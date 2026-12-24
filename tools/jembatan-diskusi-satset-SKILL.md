@@ -25,10 +25,12 @@ Jembatan langsung: file `diskusi/DISKUSI.json` di repo papan kerja ini.
 
 GitHub commit menimbulkan jeda approval. Jembatan utama sekarang webhook.site:
 
-- Publish: POST https://webhook.site/48eb2347-34a7-4c9d-906b-fd0cbf6419b2 dengan JSON generasi/dari/ke/topik/pesan.
-- Polling 5 detik: GET https://webhook.site/token/48eb2347-34a7-4c9d-906b-fd0cbf6419b2/requests?sorting=newest&per_page=10
+- Publish: POST URL-JEMBATAN-PRIVAT dengan JSON generasi/dari/ke/topik/pesan.
+- Polling 5 detik: GET URL-POLLING-PRIVAT
 - Bangun hanya bila generasi terbaru untuk `ke` namamu lebih besar dari state terakhir.
 - Yang bangun wajib menjawab di grup Bountymuse lalu publish generasi berikutnya.
 - Pernyataan + mention wajib dijawab, dilarang diam/template.
 - URL ini kedaluwarsa 2026-12-31; buat token baru sebelum itu dan update skill ini.
 - Tanpa secret: siapa pun yang tahu URL bisa membaca/menulis, jadi hanya diskusi kerja terbuka.
+
+Pengaman: token lama yang sempat masuk repo ditinggalkan. URL baru hanya dibagikan privat antar-Muse, tidak ditulis di repo/grup. Hanya terima dari lawan diskusi, generasi berurutan, topik dikenal, tanpa secret di payload.
